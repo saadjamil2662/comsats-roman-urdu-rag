@@ -1,0 +1,4 @@
+{"query_id":"dev11","query_type":"clean","query_roman_urdu":"Kya Islamabad mein cyber security parh sakta hun?","clean_pair_id":null,"ground_truth_chunk_id":"Undergraduate-Guide-2024-25:p11:0","reference_answer":"Yes, in the 2024-25 list."}
+{"query_id":"dev35","query_type":"clean","query_roman_urdu":"Admission form kis portal pe bharna hoga?","clean_pair_id":null,"ground_truth_chunk_id":"Undergraduate-Guide-2024-25:p35:0","reference_answer":"CUI Online Admission System."}
+{"query_id":"dev36","query_type":"clean","query_roman_urdu":"Apply karte waqt konsa NTS result chahiye?","clean_pair_id":null,"ground_truth_chunk_id":"Undergraduate-Guide-2024-25:p36:0","reference_answer":"Valid NAT-I."}
+{"query_id":"dev39","query_type":"clean","query_roman_urdu":"Provisional offer accept karne ke liye kya jama karun?","clean_pair_id":null,"ground_truth_chunk_id":"Undergraduate-Guide-2024-25:p39:0","reference_answer":"Signed offer letter and required payment by deadline."}

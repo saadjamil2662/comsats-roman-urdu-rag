@@ -1,0 +1,970 @@
+{
+  "sha256": "0c6a92769abd3390c1e972ff0ee7aa76077f5abe7eaef304692e71b69a518a31",
+  "chunks_sha256": "adad4b213e2c4f5c5a877554ff59263962b39cc4c16ffbe93dec3a28f4f12125",
+  "flagged": 0,
+  "augmented": 46113,
+  "calibration": 590,
+  "unique_strings": 126752,
+  "matches": [
+    {
+      "id": "C001",
+      "lev": 0.4,
+      "jaccard": 0.2777777777777778,
+      "nearest": "is program mein general merit kitni percentage mein hota hai"
+    },
+    {
+      "id": "C002",
+      "lev": 0.4534883720930233,
+      "jaccard": 0.35294117647058826,
+      "nearest": "economics aur data science ke shamil hua konsa program ho sakta hain"
+    },
+    {
+      "id": "C003",
+      "lev": 0.49382716049382713,
+      "jaccard": 0.3157894736842105,
+      "nearest": "is list mein kahaan interior design ka naam hai"
+    },
+    {
+      "id": "C004",
+      "lev": 0.472972972972973,
+      "jaccard": 0.3684210526315789,
+      "nearest": "3 credit hour course mein kitni theory time hoti hai"
+    },
+    {
+      "id": "C005",
+      "lev": 0.44303797468354433,
+      "jaccard": 0.29411764705882354,
+      "nearest": "bs programs mein kitni minors hain jin mein hr hota hai"
+    },
+    {
+      "id": "C006",
+      "lev": 0.4897959183673469,
+      "jaccard": 0.23809523809523808,
+      "nearest": "general education kis tarhan ke courses mein kitni credit hours hain"
+    },
+    {
+      "id": "C007",
+      "lev": 0.4675324675324676,
+      "jaccard": 0.3333333333333333,
+      "nearest": "semester se pehe kis ko reised crrcla dekhne ko btya gaa hai"
+    },
+    {
+      "id": "C008",
+      "lev": 0.6515151515151515,
+      "jaccard": 0.2857142857142857,
+      "nearest": "arts and humanities course kitne credit hour ka hai"
+    },
+    {
+      "id": "C009",
+      "lev": 0.5909090909090908,
+      "jaccard": 0.3333333333333333,
+      "nearest": "natural sciences mein kitni credit hour lab ka hissa hain"
+    },
+    {
+      "id": "C010",
+      "lev": 0.4367816091954023,
+      "jaccard": 0.2222222222222222,
+      "nearest": "credit hours of functional english k mein kitni hain"
+    },
+    {
+      "id": "C011",
+      "lev": 0.5128205128205128,
+      "jaccard": 0.3076923076923077,
+      "nearest": "clar and informative essays ka course ktni credit hour hy"
+    },
+    {
+      "id": "C012",
+      "lev": 0.5161290322580645,
+      "jaccard": 0.2857142857142857,
+      "nearest": "quantitative reasoning category mein kitni total credit hours hain"
+    },
+    {
+      "id": "C013",
+      "lev": 0.49230769230769234,
+      "jaccard": 0.29411764705882354,
+      "nearest": "ek student kitni minors ko same time par follow kar sakta hai"
+    },
+    {
+      "id": "C014",
+      "lev": 0.6125,
+      "jaccard": 0.4,
+      "nearest": "ideology and constitution of pakistan koi course kitni credit hours ka hota hain"
+    },
+    {
+      "id": "C015",
+      "lev": 0.44318181818181823,
+      "jaccard": 0.29411764705882354,
+      "nearest": "main subjects ko pass krne k liye kya zaroori hy"
+    },
+    {
+      "id": "C016",
+      "lev": 0.5696202531645569,
+      "jaccard": 0.30434782608695654,
+      "nearest": "civics course mein students ko kis tarah se involve krna zaroori hain"
+    },
+    {
+      "id": "C017",
+      "lev": 0.603448275862069,
+      "jaccard": 0.4166666666666667,
+      "nearest": "entrepreneurship course kitni credit hours ke hain"
+    },
+    {
+      "id": "C018",
+      "lev": 0.6363636363636364,
+      "jaccard": 0.26666666666666666,
+      "nearest": "associate degree mein allied courses kitni umr hoti hain"
+    },
+    {
+      "id": "C019",
+      "lev": 0.5909090909090908,
+      "jaccard": 0.4166666666666667,
+      "nearest": "minor mein kitni courses same cluster se ho sakte hain"
+    },
+    {
+      "id": "C020",
+      "lev": 0.5,
+      "jaccard": 0.26666666666666666,
+      "nearest": "minor courses ki list abhi tak notifie ho chuki hai ya na"
+    },
+    {
+      "id": "C021",
+      "lev": 0.475,
+      "jaccard": 0.35294117647058826,
+      "nearest": "internship kitne semesters ke baad hoti hai"
+    },
+    {
+      "id": "C022",
+      "lev": 0.48611111111111116,
+      "jaccard": 0.26666666666666666,
+      "nearest": "field experience kaha kaha schedule ho skti hain"
+    },
+    {
+      "id": "C023",
+      "lev": 0.536231884057971,
+      "jaccard": 0.2857142857142857,
+      "nearest": "capstone project mein kis ki supervision zaroori hai"
+    },
+    {
+      "id": "C024",
+      "lev": 0.65625,
+      "jaccard": 0.42857142857142855,
+      "nearest": "capstone project ka minimum credit hour kia hy"
+    },
+    {
+      "id": "C025",
+      "lev": 0.5121951219512195,
+      "jaccard": 0.35294117647058826,
+      "nearest": "pre medical students ko kitni engineering programs mein apply krna hoga"
+    },
+    {
+      "id": "C026",
+      "lev": 0.45945945945945943,
+      "jaccard": 0.25,
+      "nearest": "form ka nam kia hy jo minor declare krne k liye zaroori hy"
+    },
+    {
+      "id": "C027",
+      "lev": 0.5205479452054795,
+      "jaccard": 0.25,
+      "nearest": "minor k liye kitni different departments courses accept ki jati hain"
+    },
+    {
+      "id": "C028",
+      "lev": 0.5263157894736843,
+      "jaccard": 0.3333333333333333,
+      "nearest": "kis major mein minor ki trha hamesha apni department se ho skti hai"
+    },
+    {
+      "id": "C029",
+      "lev": 0.48958333333333337,
+      "jaccard": 0.3125,
+      "nearest": "minor ka eligibility kis qualification par depend karta hai"
+    },
+    {
+      "id": "C030",
+      "lev": 0.4411764705882353,
+      "jaccard": 0.1875,
+      "nearest": "minor courses fail hue to kaise repeat krna hoga"
+    },
+    {
+      "id": "C031",
+      "lev": 0.641025641025641,
+      "jaccard": 0.5263157894736842,
+      "nearest": "minor mein koi aur relevant course add krne k liye kis k approval zaroori hy"
+    },
+    {
+      "id": "C032",
+      "lev": 0.48484848484848486,
+      "jaccard": 0.3333333333333333,
+      "nearest": "minor ke crss kis tarah se arange hona chahiye"
+    },
+    {
+      "id": "C033",
+      "lev": 0.4576271186440678,
+      "jaccard": 0.4666666666666667,
+      "nearest": "minor declare kana se phle kis se mtng zrri hai"
+    },
+    {
+      "id": "C034",
+      "lev": 0.5901639344262295,
+      "jaccard": 0.38461538461538464,
+      "nearest": "minor declaration mein hod kis tarah madad kar sakta hai"
+    },
+    {
+      "id": "C035",
+      "lev": 0.6515151515151515,
+      "jaccard": 0.4,
+      "nearest": "minor approve krna se phle kis se interview k zrrt ho skti hy"
+    },
+    {
+      "id": "C036",
+      "lev": 0.4558823529411765,
+      "jaccard": 0.2631578947368421,
+      "nearest": "ek form mein kitni program preferences dini par hain"
+    },
+    {
+      "id": "C037",
+      "lev": 0.45569620253164556,
+      "jaccard": 0.2777777777777778,
+      "nearest": "is form k sath kitni scanned copies documents submit karni hain"
+    },
+    {
+      "id": "C038",
+      "lev": 0.45679012345679015,
+      "jaccard": 0.29411764705882354,
+      "nearest": "can i use a hope certificate if my final result is awaited"
+    },
+    {
+      "id": "C039",
+      "lev": 0.4736842105263158,
+      "jaccard": 0.2,
+      "nearest": "online application submit karne se pehle kya check krna hoga"
+    },
+    {
+      "id": "C040",
+      "lev": 0.6455696202531646,
+      "jaccard": 0.4117647058823529,
+      "nearest": "apply krne se pehle kis tarhan eligibility check krna zaroori hy"
+    },
+    {
+      "id": "C041",
+      "lev": 0.4534883720930233,
+      "jaccard": 0.29411764705882354,
+      "nearest": "engineering bachon ki degree mein test ka kitna percentage hai"
+    },
+    {
+      "id": "C042",
+      "lev": 0.48051948051948057,
+      "jaccard": 0.3333333333333333,
+      "nearest": "general merit mein kitni weightage past academic scores ko milta hy"
+    },
+    {
+      "id": "C043",
+      "lev": 0.43999999999999995,
+      "jaccard": 0.3333333333333333,
+      "nearest": "minor ke courses kis tarhan arrange hote hain"
+    },
+    {
+      "id": "C044",
+      "lev": 0.47058823529411764,
+      "jaccard": 0.3125,
+      "nearest": "kreative aptitude test mein khatoot likhne ka kitna percentage hai"
+    },
+    {
+      "id": "C045",
+      "lev": 0.4933333333333333,
+      "jaccard": 0.375,
+      "nearest": "creative aptitude mein kis test ka weightage zyada hay interview ya drawing"
+    },
+    {
+      "id": "C046",
+      "lev": 0.42708333333333337,
+      "jaccard": 0.375,
+      "nearest": "interview pehunchne k liye minimum marks kitni zaroori hain"
+    },
+    {
+      "id": "C047",
+      "lev": 0.472972972972973,
+      "jaccard": 0.35294117647058826,
+      "nearest": "b arch mein drawing test kitni percentage mein include hoti hai"
+    },
+    {
+      "id": "C048",
+      "lev": 0.5333333333333333,
+      "jaccard": 0.375,
+      "nearest": "interior design ke maximum kitne saal ki duration hoti hai"
+    },
+    {
+      "id": "C049",
+      "lev": 0.4383561643835616,
+      "jaccard": 0.3076923076923077,
+      "nearest": "shortlisted candidates ke liye interviews kaha honge"
+    },
+    {
+      "id": "C050",
+      "lev": 0.5,
+      "jaccard": 0.42857142857142855,
+      "nearest": "department mein minor list bana hi nahi hai ya bana hai"
+    },
+    {
+      "id": "C051",
+      "lev": 0.42708333333333337,
+      "jaccard": 0.29411764705882354,
+      "nearest": "where do i need to submit the original certificates along with attested copies"
+    },
+    {
+      "id": "C052",
+      "lev": 0.5846153846153845,
+      "jaccard": 0.4,
+      "nearest": "passport size photo ke back pe kya likhna zaruri hai"
+    },
+    {
+      "id": "C053",
+      "lev": 0.5205479452054795,
+      "jaccard": 0.2857142857142857,
+      "nearest": "admission ke liye kitni teaching days ki limit hai"
+    },
+    {
+      "id": "C054",
+      "lev": 0.47619047619047616,
+      "jaccard": 0.2777777777777778,
+      "nearest": "university k financial support programs kis tarah mein hain"
+    },
+    {
+      "id": "C055",
+      "lev": 0.4487179487179487,
+      "jaccard": 0.23809523809523808,
+      "nearest": "minor ki cgpa graduation verification mein kaise role play krti hai"
+    },
+    {
+      "id": "C056",
+      "lev": 0.4782608695652174,
+      "jaccard": 0.35294117647058826,
+      "nearest": "provisional admission offer letter ke saath kya milta hain"
+    },
+    {
+      "id": "C057",
+      "lev": 0.6458333333333333,
+      "jaccard": 0.3888888888888889,
+      "nearest": "hope certificate wale candidate ko kitni teaching days mein results dene hain"
+    },
+    {
+      "id": "C058",
+      "lev": 0.63,
+      "jaccard": 0.35,
+      "nearest": "foreign qualification ki equivalence certificate kab nahi submit ki gyi to admission cancel hojayegi"
+    },
+    {
+      "id": "C059",
+      "lev": 0.4653465346534653,
+      "jaccard": 0.2608695652173913,
+      "nearest": "hope certificate se admit ho chuka student kitni minimum marks daal sakta hai"
+    },
+    {
+      "id": "C060",
+      "lev": 0.4931506849315068,
+      "jaccard": 0.26666666666666666,
+      "nearest": "offer accept krne ke saath konsa fee zaroori hy"
+    },
+    {
+      "id": "C061",
+      "lev": 0.46376811594202894,
+      "jaccard": 0.3,
+      "nearest": "agr confirmation deadline tak na kr paey to kya ho jayega"
+    },
+    {
+      "id": "C062",
+      "lev": 0.5277777777777778,
+      "jaccard": 0.19047619047619047,
+      "nearest": "orientation mein kya kon kon say policies discuss hote hain"
+    },
+    {
+      "id": "C063",
+      "lev": 0.5064935064935066,
+      "jaccard": 0.3333333333333333,
+      "nearest": "financial support mein kis tarah qarz e hasna include hy"
+    },
+    {
+      "id": "C064",
+      "lev": 0.5294117647058824,
+      "jaccard": 0.2857142857142857,
+      "nearest": "kaha se financial assistance mil sakta hai"
+    },
+    {
+      "id": "C065",
+      "lev": 0.4852941176470589,
+      "jaccard": 0.3125,
+      "nearest": "scholarships k details kis tarah pa saktay hain"
+    },
+    {
+      "id": "C066",
+      "lev": 0.5068493150684932,
+      "jaccard": 0.3125,
+      "nearest": "kahan se admissions incharge ko call kr skti hon"
+    },
+    {
+      "id": "C067",
+      "lev": 0.5507246376811594,
+      "jaccard": 0.38461538461538464,
+      "nearest": "admissions incharge ki phone number batayen"
+    },
+    {
+      "id": "C068",
+      "lev": 0.4897959183673469,
+      "jaccard": 0.23529411764705882,
+      "nearest": "bs electrical engineering mein konsi semesters admit hoti hain"
+    },
+    {
+      "id": "C069",
+      "lev": 0.5061728395061729,
+      "jaccard": 0.3333333333333333,
+      "nearest": "computer engineering mein kitne credit hrs zaroori hain"
+    },
+    {
+      "id": "C070",
+      "lev": 0.47126436781609193,
+      "jaccard": 0.375,
+      "nearest": "department mein minors list yeha tak nahi bana hi nahi hai"
+    },
+    {
+      "id": "C071",
+      "lev": 0.524390243902439,
+      "jaccard": 0.25,
+      "nearest": "pre medical students ko kya course clear krna hoga dono semesters mein"
+    },
+    {
+      "id": "C072",
+      "lev": 0.6282051282051282,
+      "jaccard": 0.4666666666666667,
+      "nearest": "computer science program k minimum credit hours kiti hain"
+    },
+    {
+      "id": "C073",
+      "lev": 0.4651162790697675,
+      "jaccard": 0.4117647058823529,
+      "nearest": "health sciences faculty mein kitni departments hain"
+    },
+    {
+      "id": "C074",
+      "lev": 0.4719101123595506,
+      "jaccard": 0.4,
+      "nearest": "konsa minor accounting and finance k liye di gai hai"
+    },
+    {
+      "id": "C075",
+      "lev": 0.5125,
+      "jaccard": 0.4,
+      "nearest": "can digital business management be an option for minors"
+    },
+    {
+      "id": "C076",
+      "lev": 0.5402298850574713,
+      "jaccard": 0.3157894736842105,
+      "nearest": "subjects mein mathematics with data science kitni bar aya hai"
+    },
+    {
+      "id": "C077",
+      "lev": 0.5308641975308642,
+      "jaccard": 0.4,
+      "nearest": "comsats mein economics with data science course kya h"
+    },
+    {
+      "id": "C078",
+      "lev": 0.45977011494252873,
+      "jaccard": 0.35714285714285715,
+      "nearest": "koien sessions mein kis topics k baare mein details mil sakti hain"
+    },
+    {
+      "id": "C079",
+      "lev": 0.48611111111111116,
+      "jaccard": 0.3125,
+      "nearest": "bs programs mein kitni minors hain jin mein hr hota hai"
+    },
+    {
+      "id": "C080",
+      "lev": 0.42352941176470593,
+      "jaccard": 0.3,
+      "nearest": "bs chem mein minor konsa subject hota hain"
+    },
+    {
+      "id": "C081",
+      "lev": 0.47560975609756095,
+      "jaccard": 0.2857142857142857,
+      "nearest": "science faculty mein kitni departments hain"
+    },
+    {
+      "id": "C082",
+      "lev": 0.46846846846846846,
+      "jaccard": 0.30434782608695654,
+      "nearest": "pre medical student ko kitni credit hours ki deficiency course ki zaroorat hoti hai"
+    },
+    {
+      "id": "C083",
+      "lev": 0.4605263157894737,
+      "jaccard": 0.42857142857142855,
+      "nearest": "is applied mathematics included in the minors list"
+    },
+    {
+      "id": "C084",
+      "lev": 0.5465116279069768,
+      "jaccard": 0.3333333333333333,
+      "nearest": "remote sensing gis comsats islamabad campus mein kahan mention ho raha hai"
+    },
+    {
+      "id": "C085",
+      "lev": 0.47058823529411764,
+      "jaccard": 0.46153846153846156,
+      "nearest": "kis department ne minor ka curriculum define kiya jata hai"
+    },
+    {
+      "id": "C086",
+      "lev": 0.5897435897435898,
+      "jaccard": 0.4375,
+      "nearest": "electronics and computing program k minimum credit hours kitne hain"
+    },
+    {
+      "id": "C087",
+      "lev": 0.4269662921348315,
+      "jaccard": 0.25,
+      "nearest": "in which department is bioinformatics available at comsats islamabad"
+    },
+    {
+      "id": "C088",
+      "lev": 0.4056603773584906,
+      "jaccard": 0.35294117647058826,
+      "nearest": "faculty of health sciences mein kaunsa department biotechnology program teach karta hai"
+    },
+    {
+      "id": "C089",
+      "lev": 0.5945945945945945,
+      "jaccard": 0.38461538461538464,
+      "nearest": "architecture program mein minimum kitne semesters zaroori hy"
+    },
+    {
+      "id": "C090",
+      "lev": 0.6103896103896104,
+      "jaccard": 0.3333333333333333,
+      "nearest": "interior design k liye minimum credit hours kitne hain"
+    },
+    {
+      "id": "N001",
+      "lev": 0.40625,
+      "jaccard": 0.29411764705882354,
+      "nearest": "dprtmnt me kia mnrs options hy ya nai"
+    },
+    {
+      "id": "N004",
+      "lev": 0.4137931034482759,
+      "jaccard": 0.2857142857142857,
+      "nearest": "1 crdt hr ktni thry or prctcl time ka bna hy"
+    },
+    {
+      "id": "N006",
+      "lev": 0.41463414634146345,
+      "jaccard": 0.21739130434782608,
+      "nearest": "gnrl education mn kitni cedit hours ka arts and hmnts cors hota hy"
+    },
+    {
+      "id": "N009",
+      "lev": 0.52,
+      "jaccard": 0.25,
+      "nearest": "ntrl sciences k crss ktne crdt hr ki hn"
+    },
+    {
+      "id": "N012",
+      "lev": 0.5194805194805194,
+      "jaccard": 0.18181818181818182,
+      "nearest": "quantitative reasoning ki total kitni credit hours ka hy"
+    },
+    {
+      "id": "N015",
+      "lev": 0.452054794520548,
+      "jaccard": 0.2,
+      "nearest": "main subjects ko pass krne k liye kya zaroori hy"
+    },
+    {
+      "id": "N019",
+      "lev": 0.5192307692307692,
+      "jaccard": 0.3076923076923077,
+      "nearest": "minor courses koi aur course se replace ho skta hain"
+    },
+    {
+      "id": "N021",
+      "lev": 0.46875,
+      "jaccard": 0.3125,
+      "nearest": "internship kis semstr k bd hti hy"
+    },
+    {
+      "id": "N026",
+      "lev": 0.4137931034482759,
+      "jaccard": 0.21052631578947367,
+      "nearest": "kis ko bt krna hoga mior dclre krne ke liye"
+    },
+    {
+      "id": "N030",
+      "lev": 0.4285714285714286,
+      "jaccard": 0.17647058823529413,
+      "nearest": "minor ki prerequisite courses kahan se complete krny mein madad milegi"
+    },
+    {
+      "id": "N032",
+      "lev": 0.4444444444444444,
+      "jaccard": 0.19047619047619047,
+      "nearest": "minors ke list ko department mein declare kiya gaya hai ya nahi"
+    },
+    {
+      "id": "N036",
+      "lev": 0.4285714285714286,
+      "jaccard": 0.2631578947368421,
+      "nearest": "architecure prgrm kis tarhan ka dration hy"
+    },
+    {
+      "id": "N038",
+      "lev": 0.47058823529411764,
+      "jaccard": 0.23529411764705882,
+      "nearest": "can i use a hope certificate if my final result is awaited"
+    },
+    {
+      "id": "N042",
+      "lev": 0.4193548387096774,
+      "jaccard": 0.23529411764705882,
+      "nearest": "gnrl merit me kitni wghtge past academic scrs ko mila hy"
+    },
+    {
+      "id": "N045",
+      "lev": 0.453125,
+      "jaccard": 0.26666666666666666,
+      "nearest": "ttl marks me kis test ka weightage zyada hay mtrc ya interediate"
+    },
+    {
+      "id": "N048",
+      "lev": 0.4918032786885246,
+      "jaccard": 0.2,
+      "nearest": "interior desgn k program me kina prcntge zaroori hy"
+    },
+    {
+      "id": "N051",
+      "lev": 0.3924050632911392,
+      "jaccard": 0.21052631578947367,
+      "nearest": "matric intrmdte or graduate dgre ki orgnl mrk shets kha zaroori hain"
+    },
+    {
+      "id": "N054",
+      "lev": 0.42647058823529416,
+      "jaccard": 0.2631578947368421,
+      "nearest": "bs ds ka entry kis tarhan ki institte se zrri hy"
+    },
+    {
+      "id": "N057",
+      "lev": 0.5578947368421052,
+      "jaccard": 0.22727272727272727,
+      "nearest": "hope certificate se admit hone wale students ko kitni teaching days mein results jama krni hain"
+    },
+    {
+      "id": "N061",
+      "lev": 0.43333333333333335,
+      "jaccard": 0.23529411764705882,
+      "nearest": "agr cnfrmtn ddlne tak na kr py to kya ho jayega"
+    },
+    {
+      "id": "N063",
+      "lev": 0.4920634920634921,
+      "jaccard": 0.25,
+      "nearest": "financal support me kis tarha ka support mlta hy"
+    },
+    {
+      "id": "N067",
+      "lev": 0.4736842105263158,
+      "jaccard": 0.1875,
+      "nearest": "admision cnfrm krne ka dadline kab tak hy"
+    },
+    {
+      "id": "N068",
+      "lev": 0.4375,
+      "jaccard": 0.17647058823529413,
+      "nearest": "bs elctrcl engnrng mein knsi semesters admit hoti hn"
+    },
+    {
+      "id": "N071",
+      "lev": 0.4571428571428572,
+      "jaccard": 0.21739130434782608,
+      "nearest": "pre medical stdnts ko kia cors clr krna hoga dno smstrs mein"
+    },
+    {
+      "id": "N074",
+      "lev": 0.45070422535211263,
+      "jaccard": 0.25,
+      "nearest": "bs accounting and finance minor mein hain ya nahi"
+    },
+    {
+      "id": "N078",
+      "lev": 0.410958904109589,
+      "jaccard": 0.29411764705882354,
+      "nearest": "dprtmnts mnr elgblty k lye addtional criteria set kr skty hain"
+    },
+    {
+      "id": "N082",
+      "lev": 0.4418604651162791,
+      "jaccard": 0.21739130434782608,
+      "nearest": "pre mdcl k student ko ktni credit hr k dfcncy crswrk zaroori hy"
+    },
+    {
+      "id": "N084",
+      "lev": 0.4571428571428572,
+      "jaccard": 0.23809523809523808,
+      "nearest": "remote snsng gis program knsy departments me parhaya jata h"
+    },
+    {
+      "id": "N087",
+      "lev": 0.4444444444444444,
+      "jaccard": 0.23529411764705882,
+      "nearest": "konsa prgrm bioinfrmatics ka naam rkha gaya hy"
+    },
+    {
+      "id": "N089",
+      "lev": 0.515625,
+      "jaccard": 0.25,
+      "nearest": "architecture k minimum ktni smstrs zrri hy"
+    },
+    {
+      "id": "T1",
+      "lev": 0.4516129032258065,
+      "jaccard": 0.2608695652173913,
+      "nearest": "agar form time mein nahi diya jaye to kya hoga"
+    },
+    {
+      "id": "T2",
+      "lev": 0.4714285714285714,
+      "jaccard": 0.26666666666666666,
+      "nearest": "agar form time mein nhi submit kia jaaye to kya hoga"
+    },
+    {
+      "id": "T3",
+      "lev": 0.49382716049382713,
+      "jaccard": 0.3157894736842105,
+      "nearest": "pre medical students ko kitni credit hours ki course ko complete krna zaroori hai"
+    },
+    {
+      "id": "T4",
+      "lev": 0.4444444444444444,
+      "jaccard": 0.25,
+      "nearest": "interdisciplinary courses kitne credits ka hote hain"
+    },
+    {
+      "id": "T5",
+      "lev": 0.4342105263157895,
+      "jaccard": 0.2631578947368421,
+      "nearest": "valid test score ka zaroori sy kam percentage kitna hy"
+    },
+    {
+      "id": "T6",
+      "lev": 0.388235294117647,
+      "jaccard": 0.2777777777777778,
+      "nearest": "kis department se form leni chahiye jo minor select krna hai"
+    },
+    {
+      "id": "T7",
+      "lev": 0.42105263157894735,
+      "jaccard": 0.21052631578947367,
+      "nearest": "graduation k kitni semesters ke andar hochni chahiye"
+    },
+    {
+      "id": "T8",
+      "lev": 0.46153846153846156,
+      "jaccard": 0.26666666666666666,
+      "nearest": "architecture course kitni semesters tak ho sakta hai"
+    },
+    {
+      "id": "T9",
+      "lev": 0.41891891891891897,
+      "jaccard": 0.25,
+      "nearest": "interview ke sath kya students ko submit krna hota hy"
+    },
+    {
+      "id": "T10",
+      "lev": 0.4158415841584159,
+      "jaccard": 0.17391304347826086,
+      "nearest": "semester se pehle konsa department head webpage visit krna zaroori hai"
+    },
+    {
+      "id": "T11",
+      "lev": 0.5147058823529411,
+      "jaccard": 0.3333333333333333,
+      "nearest": "undergraduate programs ne kis policy ko follow ki hai"
+    },
+    {
+      "id": "T12",
+      "lev": 0.41428571428571426,
+      "jaccard": 0.3076923076923077,
+      "nearest": "diploma ko complete karne ke liye kitni marks zaroori hain"
+    },
+    {
+      "id": "T13",
+      "lev": 0.4883720930232558,
+      "jaccard": 0.25,
+      "nearest": "general merit mein kitna percentage past academic score ke liye hai"
+    },
+    {
+      "id": "T14",
+      "lev": 0.421875,
+      "jaccard": 0.26666666666666666,
+      "nearest": "computer engineering ki kitni fees hongi"
+    },
+    {
+      "id": "T15",
+      "lev": 0.42622950819672134,
+      "jaccard": 0.23076923076923078,
+      "nearest": "design k sath konsa program campus mein parha jata hai"
+    },
+    {
+      "id": "T16",
+      "lev": 0.4683544303797469,
+      "jaccard": 0.3333333333333333,
+      "nearest": "minor designation transcript mein kis tarha show hota hai"
+    },
+    {
+      "id": "T17",
+      "lev": 0.4545454545454546,
+      "jaccard": 0.2,
+      "nearest": "mnr k zrri subjects ko kis tarh register kra hoga"
+    },
+    {
+      "id": "T18",
+      "lev": 0.5063291139240507,
+      "jaccard": 0.3125,
+      "nearest": "deficiency course kabi se kitni waqt mein complete krna hoga"
+    },
+    {
+      "id": "T19",
+      "lev": 0.45783132530120485,
+      "jaccard": 0.3333333333333333,
+      "nearest": "minor ka eligibility kis qualification par depend karta hai"
+    },
+    {
+      "id": "T20",
+      "lev": 0.43529411764705883,
+      "jaccard": 0.3333333333333333,
+      "nearest": "minor list mein kon sa subject mention kiya gaya hai"
+    },
+    {
+      "id": "T21",
+      "lev": 0.39473684210526316,
+      "jaccard": 0.19047619047619047,
+      "nearest": "b arch ke liye kitni percentage zaroori hain interview lene ke liye"
+    },
+    {
+      "id": "T22",
+      "lev": 0.39743589743589747,
+      "jaccard": 0.2222222222222222,
+      "nearest": "agar 20 din mein office approve na kare to kya hoga"
+    },
+    {
+      "id": "T23",
+      "lev": 0.4487179487179487,
+      "jaccard": 0.35,
+      "nearest": "kis minor ko computer science mein izdaad kiya ja sakta hain"
+    },
+    {
+      "id": "T24",
+      "lev": 0.44680851063829785,
+      "jaccard": 0.2727272727272727,
+      "nearest": "associate degree mein allied course kitni credit ka ho sakta hai"
+    },
+    {
+      "id": "T25",
+      "lev": 0.5263157894736843,
+      "jaccard": 0.38461538461538464,
+      "nearest": "associate degree mein allied courses kitni umr hoti hain"
+    },
+    {
+      "id": "T26",
+      "lev": 0.42168674698795183,
+      "jaccard": 0.2222222222222222,
+      "nearest": "cmptr sience ke sath kis minor ko select kr sakta hon"
+    },
+    {
+      "id": "T27",
+      "lev": 0.4285714285714286,
+      "jaccard": 0.23076923076923078,
+      "nearest": "admissions ka kaam kaun karta hai"
+    },
+    {
+      "id": "T28",
+      "lev": 0.44999999999999996,
+      "jaccard": 0.2222222222222222,
+      "nearest": "general education mein kitni courses say shaamil hoti hai"
+    },
+    {
+      "id": "T29",
+      "lev": 0.45833333333333337,
+      "jaccard": 0.25,
+      "nearest": "final result wait karne wale ko kia de diya jata hy"
+    },
+    {
+      "id": "T30",
+      "lev": 0.4,
+      "jaccard": 0.2,
+      "nearest": "iss certificate ke saath kab admission apply krna zaroori hai"
+    },
+    {
+      "id": "TN1",
+      "lev": 0.40740740740740744,
+      "jaccard": 0.25,
+      "nearest": "aer frm tme mein ni sbmt kia jye to kya hoga"
+    },
+    {
+      "id": "TN4",
+      "lev": 0.4193548387096774,
+      "jaccard": 0.2222222222222222,
+      "nearest": "bs geology k cors konsi smstrs me prvde hty hain"
+    },
+    {
+      "id": "TN7",
+      "lev": 0.417910447761194,
+      "jaccard": 0.1875,
+      "nearest": "quantitative reasoning k ttl ktni crdt hours hy"
+    },
+    {
+      "id": "TN12",
+      "lev": 0.43333333333333335,
+      "jaccard": 0.25,
+      "nearest": "minor declre karne k lye kis se mtng krni hogi"
+    },
+    {
+      "id": "TN14",
+      "lev": 0.3928571428571429,
+      "jaccard": 0.2222222222222222,
+      "nearest": "computer engineering ki kitni fees hongi"
+    },
+    {
+      "id": "TN17",
+      "lev": 0.42105263157894735,
+      "jaccard": 0.15384615384615385,
+      "nearest": "mnor designation transcrpt mein ksa hgi"
+    },
+    {
+      "id": "TN20",
+      "lev": 0.44594594594594594,
+      "jaccard": 0.2631578947368421,
+      "nearest": "kis discipline se computer science ka minor lena zaroori hy"
+    },
+    {
+      "id": "TN24",
+      "lev": 0.472972972972973,
+      "jaccard": 0.23809523809523808,
+      "nearest": "assocate degree me allied cors kitni crdt hr ki ho skti hn"
+    },
+    {
+      "id": "TN26",
+      "lev": 0.4492753623188406,
+      "jaccard": 0.21052631578947367,
+      "nearest": "computer science mein major kiun select kr skta hoon"
+    },
+    {
+      "id": "TN30",
+      "lev": 0.3857142857142857,
+      "jaccard": 0.21052631578947367,
+      "nearest": "iss crtfcte ke sth kab admission apply krna zrri hy"
+    }
+  ]
+}

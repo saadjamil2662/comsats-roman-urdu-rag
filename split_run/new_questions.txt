@@ -1,0 +1,19 @@
+Migration:p2:0|Medical grounds par campus badalne ke liye reports ko CUI mein kaun verify karta hai?|The CUI Medical Officer verifies them.
+Migration:p2:0|PEC accredited program mein migration ke liye pehle kis body ka NOC lena hai?|The sending campus must obtain a prior NOC from PEC.
+Migration:p2:1|Kya university baghair wajah bataye meri migration ki request reject kar sakti hai?|Yes. Migration is not a right and the administration can refuse without giving a reason.|uni bgair wja btaye mgration rqst rjct kr skti hy?
+Migration:p2:1|Campus migration ki fees kahan jama karwaun?|Pay at the accounts section of the parent campus.
+Migration:p2:1|Parent campus se migration application ke saath kaunsa record aur certificate jana chahiye?|The complete academic record and the parent campus NOC.
+Migration:p3:0|Migration ka notification aa jaye to kya main faisla wapas le sakta hoon?|No. Migration cannot be cancelled or reversed after notification.|mgrtn ka notif aa gya ab cncl ho skti h?
+Migration:p3:0|Campus change hone pe meri advance fee aur refundable security ka kya hoga?|The parent campus forwards both to the destination campus.
+Migration:p3:0|Kya semester ke darmiyan parent campus migration request process karega?|No. The parent campus will not process migration requests during the semester.
+Plagiarism:p5:0|HEC ne sab se pehli plagiarism policy kis saal introduce ki thi?|HEC introduced it in 2007.|hec ki phli plagrsm polcy kb ai thi?
+Plagiarism:p7:1|Kisi aur ke copyrighted gaane ka cover baghair permission perform karna policy mein kis tarah dekha gaya hai?|The policy lists performing a cover without permission as an example of plagiarism.
+Plagiarism:p9:0|Research mein data ghadna kis qism ka plagiarism hai?|Fabricating data is data plagiarism.
+Plagiarism:p9:0|Kya HEC ki plagiarism policy private universities ke staff pe bhi lagti hai?|Yes. It covers staff at both public and private universities in Pakistan.
+Plagiarism:p11:0|Bahar se plagiarism complaint bhejne wala foreigner identity proof mein kya de sakta hai?|A passport or other legally valid proof of identity.
+Plagiarism:p14:0|UAPSC ko apni findings aur recommendations kitne din mein head ko deni hoti hain?|Within 60 days.|uapsc fndngs head ko ktne din me deni hn?
+Plagiarism:p19:0|NPSC ki meeting ke quorum mein kitne members aur kitne subject experts zaroori hain?|Two-thirds of members, including at least one subject expert.
+Plagiarism:p19:0|Plagiarism ki doosri appeal NPSC ko pehli complaint se kitni muddat tak de sakte hain?|Within six months of the first complaint.
+Plagiarism:p23:0|HEC undertaking pe sab authors ke sign na hon to corresponding author kis ki taraf se sign karta hai?|The corresponding author signs on behalf of all authors with their authorization.
+Plagiarism:p24:0|UAPSC ke sample TORs mein final report tayyar karna kis ki duty hai?|The convenor completes the final report.|uapsc k sample tors me fnl rprt kon bnata h?
+Plagiarism:p28:1|HEC ke FAQ mein aik hi source se kitni similarity allowed hai?|Less than 5 percent from a single source.|hec faq aik src se ktni simlrty allow krta hy?

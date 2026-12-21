@@ -1,0 +1,17 @@
+{
+  "held": [
+    "Migration.pdf",
+    "Plagiarism.pdf"
+  ],
+  "train": [
+    "Deficiency.pdf",
+    "Graduate2025.pdf",
+    "IslamicCourse.pdf",
+    "MSAdmission.pdf",
+    "UGPolicy.pdf",
+    "Undergraduate-Guide-2024-25.pdf"
+  ],
+  "corpus_sha256": "adad4b213e2c4f5c5a877554ff59263962b39cc4c16ffbe93dec3a28f4f12125",
+  "train_chunks": 242,
+  "held_chunks": 50
+}

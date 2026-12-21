@@ -1,0 +1,10 @@
+{"query_id":"q00","query_roman_urdu":"Attendance kitni chahiye","query_type":"clean","clean_pair_id":null,"ground_truth_chunk_id":"sample:p1:0","reference_answer":"Students must attend 80 percent of classes."}
+{"query_id":"q01","query_roman_urdu":"atndnce ktni chahye","query_type":"noisy","clean_pair_id":"q00","ground_truth_chunk_id":"sample:p1:0","reference_answer":"Students must attend 80 percent of classes."}
+{"query_id":"q10","query_roman_urdu":"Refund kab tak milta hai","query_type":"clean","clean_pair_id":null,"ground_truth_chunk_id":"sample:p2:0","reference_answer":"Refund requests are due within seven days."}
+{"query_id":"q11","query_roman_urdu":"rfnd kb tk milta hy","query_type":"noisy","clean_pair_id":"q10","ground_truth_chunk_id":"sample:p2:0","reference_answer":"Refund requests are due within seven days."}
+{"query_id":"q20","query_roman_urdu":"Library kab band hoti hai","query_type":"clean","clean_pair_id":null,"ground_truth_chunk_id":"sample:p3:0","reference_answer":"The library closes at six."}
+{"query_id":"q21","query_roman_urdu":"libry kb bnd hoti hy","query_type":"noisy","clean_pair_id":"q20","ground_truth_chunk_id":"sample:p3:0","reference_answer":"The library closes at six."}
+{"query_id":"q30","query_roman_urdu":"Probation kis GPA par hoti hai","query_type":"clean","clean_pair_id":null,"ground_truth_chunk_id":"sample:p4:0","reference_answer":"Probation begins below a 2.0 GPA."}
+{"query_id":"q31","query_roman_urdu":"probtion kis gpa pr hoti hy","query_type":"noisy","clean_pair_id":"q30","ground_truth_chunk_id":"sample:p4:0","reference_answer":"Probation begins below a 2.0 GPA."}
+{"query_id":"q40","query_roman_urdu":"Scholarship kab khulti hai","query_type":"clean","clean_pair_id":null,"ground_truth_chunk_id":"sample:p5:0","reference_answer":"Scholarship applications open in May."}
+{"query_id":"q41","query_roman_urdu":"scolarship kb khulti hy","query_type":"noisy","clean_pair_id":"q40","ground_truth_chunk_id":"sample:p5:0","reference_answer":"Scholarship applications open in May."}

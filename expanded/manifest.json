@@ -1,0 +1,37 @@
+{
+  "Graduate2025": {
+    "url": "https://ww2.comsats.edu.pk/ro/files/Notification%202226,%2042nd%20AC,%2037th%20Meeting%20of%20BASAR,%20Graduate%20Handbook%20Complete%201.pdf",
+    "sha256": "39cb347471c5ff28421275a714911a21f60ef39687a1dd690e67b964e3fede5e",
+    "chunks": 178
+  },
+  "Migration": {
+    "url": "https://ww2.comsats.edu.pk/ro/files/Notification-1866-Inter-Campus-Migration.pdf",
+    "sha256": "b20d5a8e5c55448c5a63c6559e175b83fa9020e37cf90879026804346fdabe3e",
+    "chunks": 5
+  },
+  "Deficiency": {
+    "url": "https://ww2.comsats.edu.pk/ro/files/Notification-1863-Deficiency-Courses.pdf",
+    "sha256": "aa74c16eba42fb78750c420c3641aee0121c8b8515c447b4bac84046226fdf93",
+    "chunks": 2
+  },
+  "MSAdmission": {
+    "url": "https://ww2.comsats.edu.pk/ro/files/Notification-1865-Revised-MS-Eligibility-Creteria.pdf",
+    "sha256": "f953f95b11f8e757408eb85e79d387360e64ae1fac70d9f816a72493ed80da9c",
+    "chunks": 4
+  },
+  "IslamicCourse": {
+    "url": "https://ww2.comsats.edu.pk/ro/files/Notification-1864-Inclusion-of-Islamic-Course-in-Under-Graduate-Programs.pdf",
+    "sha256": "a1881d95aafebcbfdde3cf012eb75ba8b50b97b7c77a748ec4de6d0e589c9d5a",
+    "chunks": 2
+  },
+  "UGPolicy": {
+    "url": "https://ww2.comsats.edu.pk/ro/files/UGE-Policy%202023.pdf",
+    "sha256": "46c2114774f5478d2e15916167344115a89d399a0549e448b04bfb3a8b6ea936",
+    "chunks": 27
+  },
+  "Plagiarism": {
+    "url": "https://ww2.comsats.edu.pk/ro/files/Notification-158-Higher-Education-Commission(HEC)Anti-Plagiarism-Policy-Version2.0.pdf",
+    "sha256": "4e5aabe19292410664d80ff8752c3629b9e7f0aeb9f0be4784c3ab52746e2c2d",
+    "chunks": 45
+  }
+}

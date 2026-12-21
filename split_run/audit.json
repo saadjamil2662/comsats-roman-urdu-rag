@@ -1,0 +1,14 @@
+{
+  "token": "dbe89ba536cea2c377724ee6d5bdfc1f72843ca82e2d81f80ec73c799152d195",
+  "sha256": "2f7fe19a46933c672428bc00186d1903bffc22fbdb8801483d04005f34ca10d6",
+  "chunks_sha256": "adad4b213e2c4f5c5a877554ff59263962b39cc4c16ffbe93dec3a28f4f12125",
+  "flagged": 0,
+  "labels": 208800,
+  "pairs": 52200,
+  "fit": 46980,
+  "validation": 4620,
+  "passages": 241,
+  "augmented": 46565,
+  "calibration": 592,
+  "noise_valid": 393
+}

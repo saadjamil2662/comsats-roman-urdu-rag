@@ -95,6 +95,7 @@ def test_pipeline(tmp_path, monkeypatch):
     assert len(cfg.read(c.labels)) == 80
     assert (c.proc / "faiss_finetuned.index").exists()
     with (c.results / "results.csv").open() as f:
-        assert len(list(csv.DictReader(f))) == 21
+        rows = list(csv.DictReader(f))
+        assert len(rows) == 9 and {r["pipeline"] for r in rows} == {"C", "D", "E"}
     assert len(list(c.results.glob("*.png"))) == 3
     assert demo(c).get_api_info()

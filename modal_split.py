@@ -25,7 +25,7 @@ image = (
     .add_local_file("configs/config.yaml", "/work/configs/config.yaml")
 )
 root = Path("/store/split-v2")
-abc = ("embedder", "rewriter", "reranker")
+abc = ("embedder", "reranker")
 
 
 @app.function(
@@ -58,7 +58,6 @@ def stage(job, token, raw=b"", questions=None):
         results=str(root / "results"),
         reserve_calibration=True,
         training_passages=242,
-        rewriter_batch=16,
         batch_size=24 if job == "reranker" else 8,
         accumulation=2 if job == "embedder" else 1,
     )

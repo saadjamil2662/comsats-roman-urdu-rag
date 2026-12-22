@@ -1,4 +1,4 @@
-"""Seven-pipeline AI-authored COMSATS evaluation, using private Modal GPUs."""
+"""Three-pipeline evaluation on the frozen split."""
 
 import hashlib
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 
 import modal
 
-app = modal.App("cui-benchmark120")
+app = modal.App("cui-benchmark-cde")
 vol = modal.Volume.from_name("cui-roman-experiment")
 llm_image = (
     modal.Image.from_registry("vllm/vllm-openai:v0.8.5.post1")
@@ -107,28 +107,15 @@ def run(raw, sha, corpus_hash="", split_token=""):
     from src.utils.seeding import release
 
     vol.reload()
-    root = Path("/store/split-v2" if split_token else "/store/provisional-1800")
-    if split_token:
-        assert (root / "index.done").read_text() == split_token
-    out = root / "benchmark120" / sha[:12]
+    root = Path("/store/split-v2")
+    assert split_token and (root / "index.done").read_text() == split_token
     data = root / "data"
+    assert (
+        hashlib.sha256((data / "processed/chunks.jsonl").read_bytes()).hexdigest()
+        == corpus_hash
+    )
+    out = root / "benchmark-cde" / sha[:12]
     pipelines = PIPELINES.copy()
-    if corpus_hash:
-        from src.retrieval.adaptive import Adaptive, NoiseDense
-
-        if not split_token:
-            data = Path("/store/expanded-v1")
-        assert (
-            hashlib.sha256((data / "processed/chunks.jsonl").read_bytes()).hexdigest()
-            == corpus_hash
-        )
-        assert (data / "E.json").exists()
-        pipelines.update(D=NoiseDense, E=Adaptive)
-        out = (
-            root / "benchmark185" / sha[:12]
-            if split_token
-            else data / "benchmark160" / sha[:12]
-        )
     settings = yaml.safe_load(Path("/work/configs/config.yaml").read_text())
     settings.update(data=str(data), models=str(root / "models"), results=str(out))
     Path("/tmp/bench.yaml").write_text(yaml.safe_dump(settings))
@@ -137,7 +124,7 @@ def run(raw, sha, corpus_hash="", split_token=""):
     c.gold = out / "evaluation.jsonl"
     c.gold.write_bytes(raw)
     test = gold(c)
-    assert len(test) == (185 if split_token else 160 if corpus_hash else 120)
+    assert len(test) == 185
     llm = Chat()
     tables, review = [], []
     for name in pipelines:
@@ -146,16 +133,6 @@ def run(raw, sha, corpus_hash="", split_token=""):
         prev = read(retrieval) if retrieval.exists() else []
         done = {r["query_id"] for r in prev}
 
-        def transform(instruction, content, name=name):
-            value = llm.run.remote(
-                [(instruction, content)], 64 if name == "base-B" else 125
-            )[0]
-            if not value:
-                raise ValueError("Empty transformation")
-            c.transformed = value
-            return value
-
-        c.chat = transform
         print("Retrieving", name, len(prev), flush=True)
         if len(prev) < len(test):
             model = pipelines[name](c)
@@ -173,7 +150,7 @@ def run(raw, sha, corpus_hash="", split_token=""):
                 inputs = []
                 c.chat = lambda a, b, inputs=inputs: inputs.append((a, b)) or ""
                 answer(c, q, hits[: c.context_k])
-                c.chat = transform
+                c.chat = None
                 row = dict(
                     r,
                     run=sha,
@@ -243,22 +220,9 @@ def run(raw, sha, corpus_hash="", split_token=""):
 
 
 @app.local_entrypoint()
-def main(expanded: bool = False, split: bool = False):
-    if split:
-        raw = Path("split_run/eval.jsonl").read_bytes()
-        manifest = json.loads(Path("split_run/audit.json").read_text())
-        sha = hashlib.sha256(raw).hexdigest()
-        assert sha == manifest["sha256"] and manifest["flagged"] == 0
-        print(run.remote(raw, sha, manifest["chunks_sha256"], manifest["token"]))
-        return
-    raw = Path(
-        "expanded/eval.jsonl" if expanded else "data/gold_test/gold_test.jsonl"
-    ).read_bytes()
-    audit = json.loads(
-        Path(
-            "expanded/audit.json" if expanded else "results/benchmark120/leakage.json"
-        ).read_text()
-    )
+def main():
+    raw = Path("split_run/eval.jsonl").read_bytes()
+    manifest = json.loads(Path("split_run/audit.json").read_text())
     sha = hashlib.sha256(raw).hexdigest()
-    assert sha == audit["sha256"] and audit["flagged"] == 0
-    print(run.remote(raw, sha, audit.get("chunks_sha256", "")))
+    assert sha == manifest["sha256"] and manifest["flagged"] == 0
+    print(run.remote(raw, sha, manifest["chunks_sha256"], manifest["token"]))

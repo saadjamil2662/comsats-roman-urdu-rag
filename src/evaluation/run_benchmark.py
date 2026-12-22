@@ -10,23 +10,12 @@ from src.evaluation.faithfulness import judge
 from src.evaluation.metrics import summarize
 from src.evaluation.paired_noise import export
 from src.rag.generator import answer, context
-from src.retrieval.baseline_hyde import HyDE
-from src.retrieval.baseline_translate import Translate
-from src.retrieval.dense_retriever import Dense
+from src.retrieval.adaptive import Adaptive, NoiseDense
 from src.retrieval.rerank_retriever import Rerank
-from src.retrieval.rewriter_retriever import Rewrite
 from src.utils.config import append, config, read, save
 from src.utils.seeding import release
 
-PIPELINES = {
-    "base-A": Dense,
-    "base-B": Translate,
-    "base-C": HyDE,
-    "A": lambda c: Dense(c, True),
-    "B": Rewrite,
-    "C": Rerank,
-    "A+C": lambda c: Rerank(c, True),
-}
+PIPELINES = {"C": Rerank, "D": NoiseDense, "E": Adaptive}
 
 
 def evaluate(c, name: str, test: list[dict]) -> list[dict]:
@@ -80,7 +69,7 @@ def benchmark(c) -> None:
     if (
         c.smoke_test
         and not (c.proc / "faiss_finetuned.index").exists()
-        and any(name in ("A", "A+C") for name in c.pipelines)
+        and any(name in ("D", "E") for name in c.pipelines)
     ):
         from src.smoke import prepare
 

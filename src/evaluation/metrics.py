@@ -11,6 +11,7 @@ def metrics(rows: list[dict]) -> dict:
     return {
         "n": len(rows),
         "Recall@1": np.mean([x == 1 for x in rank]),
+        "Recall@3": np.mean([0 < x <= 3 for x in rank]),
         "Recall@5": np.mean([0 < x <= 5 for x in rank]),
         "MRR": np.mean([1 / x if x else 0 for x in rank]),
         "mean_ms": np.mean(latency),

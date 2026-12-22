@@ -28,9 +28,7 @@ def verify(path: Path, expanded=False, split=False):
     }
     with (path / "results.csv").open(encoding="utf8") as f:
         stats = list(csv.DictReader(f))
-    names = ["base-A", "base-B", "base-C", "A", "B", "C", "A+C"]
-    if expanded:
-        names.extend(["D", "E"])
+    names = ["C", "D", "E"]
     assert len(stats) == len(names) * 3
     clusters = [r["query_id"] for r in gold if r["query_type"] == "clean"]
     membership = np.array(
@@ -45,7 +43,7 @@ def verify(path: Path, expanded=False, split=False):
     rng = np.random.default_rng(42)
     n = len(clusters)
     weights = rng.multinomial(n, np.ones(n) / n, size=10000) @ membership
-    deltas = []
+
     with (path / "manual_review.csv").open(encoding="utf8") as f:
         reviews = list(csv.DictReader(f))
     assert len(reviews) == len(names) * len(gold)
@@ -66,7 +64,7 @@ def verify(path: Path, expanded=False, split=False):
         }
         print("Shared 10-word sequences in", sorted(excluded))
     cohorts = []
-    vs_a = []
+    vs_c = []
     for name in names:
         rows = read(path / (name + ".jsonl"))
         assert len(rows) == len(gold)
@@ -74,15 +72,13 @@ def verify(path: Path, expanded=False, split=False):
             assert all(row[k] == v for k, v in r.items()) and row["pipeline"] == name
             assert row["mock"] is False and row["answer"].strip() and row["evidence"]
             assert 0 <= row["faithfulness"] <= 1 and row["latency_ms"] > 0
-            if name in ("base-B", "base-C"):
-                assert row["transformed"].strip()
             ids = row["retrieved_ids"]
             assert len(set(ids)) == len(ids) == 15 and set(ids) <= docs
             target = r["ground_truth_chunk_id"]
             assert row["rank"] == (ids.index(target) + 1 if target in ids else 0)
         ranks = np.array([row["rank"] or np.inf for row in rows])
-        values = np.array([ranks <= 1, ranks <= 5, 1 / ranks])
-        metrics = ["Recall@1", "Recall@5", "MRR"]
+        values = np.array([ranks <= 1, ranks <= 3, ranks <= 5, 1 / ranks])
+        metrics = ["Recall@1", "Recall@3", "Recall@5", "MRR"]
         for subset in ("overall", "clean", "noisy"):
             keep = [subset == "overall" or row["query_type"] == subset for row in rows]
             ref = next(
@@ -101,7 +97,7 @@ def verify(path: Path, expanded=False, split=False):
                 float(ref["faithfulness"]),
             )
         if expanded:
-            if name == "A":
+            if name == "C":
                 tuned = values
             groups = {
                 "all": slice(None),
@@ -164,28 +160,14 @@ def verify(path: Path, expanded=False, split=False):
                             bounds = np.percentile(
                                 (w_ok @ d) / w_ok.sum(axis=1), [2.5, 97.5]
                             )
-                            vs_a.append([name, scope, metric, d.mean(), *bounds])
-        if name == "base-A":
-            baseline = values
-        else:
-            for metric, diff in zip(metrics, values - baseline):
-                bounds = np.percentile(
-                    (weights @ diff) / weights.sum(axis=1), [2.5, 97.5]
-                )
-                deltas.append([name, metric, diff.mean(), *bounds])
-    with (path / "delta_vs_dense.csv").open("w", newline="") as f:
-        writer = csv.writer(f)
-        writer.writerow(
-            ["pipeline", "metric", "difference_vs_base_A", "ci95_low", "ci95_high"]
-        )
-        writer.writerows(deltas)
+                            vs_c.append([name, scope, metric, d.mean(), *bounds])
     if expanded:
         for file, fields, content in [
             ("cohorts", ["pipeline", "scope", "subset", "n", *metrics], cohorts),
             (
-                "vs_tuned",
-                ["pipeline", "scope", "metric", "delta_vs_A", "lo", "hi"],
-                vs_a,
+                "vs_reranker",
+                ["pipeline", "scope", "metric", "delta_vs_C", "lo", "hi"],
+                vs_c,
             ),
         ]:
             with (path / (file + ".csv")).open("w", newline="") as f:
@@ -196,22 +178,4 @@ def verify(path: Path, expanded=False, split=False):
 
 
 if __name__ == "__main__":
-    import argparse
-
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--expanded", action="store_true")
-    parser.add_argument("--split", action="store_true")
-    args = parser.parse_args()
-    expanded = args.expanded
-    verify(
-        ROOT
-        / (
-            "split_run/results/run"
-            if args.split
-            else "expanded/results/run"
-            if expanded
-            else "results/benchmark120/run"
-        ),
-        expanded,
-        args.split,
-    )
+    verify(ROOT / "split_run/results/run", split=True)

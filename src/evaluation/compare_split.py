@@ -19,7 +19,7 @@ def compare():
     test = read(root / "eval.jsonl")
     assert test[:160] == read(ROOT / "expanded/eval.jsonl")
     audit = json.loads((root / "audit.json").read_text())
-    names = ["base-A", "base-B", "base-C", "A", "B", "C", "A+C", "D", "E"]
+    names = ["C", "D", "E"]
     held = np.array(
         [
             r["ground_truth_chunk_id"].split(":")[0] in ("Migration", "Plagiarism")

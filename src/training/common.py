@@ -18,8 +18,6 @@ def tiny(c, kind: str) -> str:
         BertForSequenceClassification,
         BertModel,
         PreTrainedTokenizerFast,
-        T5Config,
-        T5ForConditionalGeneration,
     )
 
     torch.set_num_threads(2)
@@ -52,31 +50,17 @@ def tiny(c, kind: str) -> str:
     )
     tok.model_input_names = ["input_ids", "attention_mask"]
     tok.save_pretrained(path)
-    if kind == "rewriter":
-        model = T5ForConditionalGeneration(
-            T5Config(
-                vocab_size=len(vocab),
-                d_model=16,
-                d_kv=8,
-                d_ff=32,
-                num_layers=1,
-                num_heads=2,
-                decoder_start_token_id=0,
-                eos_token_id=2,
-            )
+    cls = BertModel if kind == "embedder" else BertForSequenceClassification
+    model = cls(
+        BertConfig(
+            vocab_size=len(vocab),
+            hidden_size=16,
+            num_hidden_layers=1,
+            num_attention_heads=2,
+            intermediate_size=32,
+            num_labels=1,
         )
-    else:
-        cls = BertModel if kind == "embedder" else BertForSequenceClassification
-        model = cls(
-            BertConfig(
-                vocab_size=len(vocab),
-                hidden_size=16,
-                num_hidden_layers=1,
-                num_attention_heads=2,
-                intermediate_size=32,
-                num_labels=1,
-            )
-        )
+    )
     model.save_pretrained(path)
     return str(path)
 
@@ -103,9 +87,7 @@ def setup(c, kind: str) -> tuple[str, dict, dict]:
     }
     gpu = torch.cuda.is_available() and not c.smoke_test
     bf = gpu and torch.cuda.is_bf16_supported()
-    batch = 2 if c.smoke_test or kind == "rewriter" else c.batch_size
-    if kind == "rewriter" and not c.smoke_test:
-        batch = getattr(c, "rewriter_batch", batch)
+    batch = 2 if c.smoke_test else c.batch_size
     args = {
         "output_dir": str(c.models / (kind + "_checkpoints")),
         "seed": c.seed,
